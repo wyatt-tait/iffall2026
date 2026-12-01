@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #dde5c8;
+  color: #222222;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
+
+
+/* Top bar */
+
+.site-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 36px;
+  padding: 0 16px;
+  background-color: #271d19;
+  background-image: url("../Images/WeaponsContainer-web.jpg");
+  background-size: cover;
+  background-blend-mode: overlay;
+}
+
+.site-name {
+  margin: 0;
+  color: #f9f9dc;
+  font-family: "IM Fell English", Georgia, serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: bold;
+}
+
+
+/* Title */
+
+.page-head {
+  padding: 80px 16px 70px;
+  background-color: #f9f9dc;
+  background-image: url("../Images/WeaponsContainer-web.jpg");
+  background-size: cover;
+  text-align: center;
+}
+
+.page-title {
+  margin: 0;
+  color: #111111;
+  font-family: "IM Fell English SC", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: normal;
+  line-height: 1.05;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+
+/* Reflection column */
+
+.reflection {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+}
+
+.reflection section {
+  margin-bottom: 44px;
+}
+
+.reflection section:last-child {
+  margin-bottom: 0;
+}
+
+.reflection h2 {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1.5px solid #222222;
+  font-family: "IM Fell English", Georgia, serif;
+  font-size: 1.9rem;
+  font-style: italic;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+.reflection p {
+  margin: 0 0 16px;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.reflection p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* Smaller screens */
+
+@media (max-width: 700px) {
+  .site-header {
+    height: 32px;
+  }
+
+  .site-name {
+    font-size: 1rem;
+  }
+
+  .page-head {
+    padding: 56px 16px 48px;
+  }
+
+  .page-title {
+    font-size: 2.4rem;
+  }
+
+  .reflection {
+    padding: 40px 28px 50px;
+  }
+
+  .reflection h2 {
+    font-size: 1.6rem;
+  }
+
+  .reflection p {
+    font-size: 1rem;
+  }
+}
